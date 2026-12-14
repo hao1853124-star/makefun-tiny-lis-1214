@@ -8,4 +8,4 @@ for _ in range(a[0]):
   else:t[j]=x
  i+=n;o+=str(len(t)),
 os.makedirs('/output',exist_ok=1)
-open('/output/'+f.split('/')[-1][:-3]+'.out','w').write('\n'.join(o))
+open('/output/'+f.rsplit('/',1)[-1][:-3]+'.out','w').write('\n'.join(o))
